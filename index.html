@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Mi Transporte Público</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <!-- Encabezado -->
+  <header>Mi Transporte Público</header>
+  
+<!-- Pantalla Mapa -->
+<div id="pantalla-mapa">
+  <div id="map"></div>
+  <section class="rutas">
+    <h3>Rutas disponibles</h3>
+    <div class="rutas-scroll">
+      <!-- Tarjetas de rutas -->
+      <div class="ruta-card" data-ruta="1">
+        <span class="ruta-nombre">Central de Autobuses - Por El Panteón - Eco Central Grande</span>
+        <button class="fav-btn"><i class="fa-regular fa-star"></i></button>
+      </div>
+      <div class="ruta-card" data-ruta="2">
+        <span class="ruta-nombre">Central de Autobuses - Walmart - Boulevard - Eco Central Grande</span>
+        <button class="fav-btn"><i class="fa-regular fa-star"></i></button>
+      </div>
+      <div class="ruta-card" data-ruta="3">
+        <span class="ruta-nombre">Ciudad Valles - Ejido El Pujal - Eco Central Grande</span>
+        <button class="fav-btn"><i class="fa-regular fa-star"></i></button>
+      </div>
+      <div class="ruta-card" data-ruta="4">
+        <span class="ruta-nombre">Colonia Bicentenario - Gavilán 3 - Eco Central Grande</span>
+        <button class="fav-btn"><i class="fa-regular fa-star"></i></button>
+      </div>
+      <div class="ruta-card" data-ruta="5">
+        <span class="ruta-nombre">Colonia El Carmen 3 - Eco Central Chica</span>
+        <button class="fav-btn"><i class="fa-regular fa-star"></i></button>
+      </div>
+      <div class="ruta-card" data-ruta="6">
+        <span class="ruta-nombre">Colonia Gregorio Osuna - Hospital - Eco Central Grande</span>
+        <button class="fav-btn"><i class="fa-regular fa-star"></i></button>
+      </div>
+      <div class="ruta-card" data-ruta="7">
+        <span class="ruta-nombre">Colonia Lázaro Cárdenas - Eco Central Chica</span>
+        <button class="fav-btn"><i class="fa-regular fa-star"></i></button>
+      </div>
+      <div class="ruta-card" data-ruta="8">
+        <span class="ruta-nombre">Colonia Santa Rosa - Cuartel Militar - Eco Central Grande</span>
+        <button class="fav-btn"><i class="fa-regular fa-star"></i></button>
+      </div>
+      <div class="ruta-card" data-ruta="9">
+        <span class="ruta-nombre">Colonia Santa Rosa - Directo Hospital General</span>
+        <button class="fav-btn"><i class="fa-regular fa-star"></i></button>
+      </div>
+      <div class="ruta-card" data-ruta="10">
+        <span class="ruta-nombre">Colonia Santa Rosa - U.A.S.L.P. Zona Huasteca</span>
+        <button class="fav-btn"><i class="fa-regular fa-star"></i></button>
+      </div>
+      <div class="ruta-card" data-ruta="11">
+        <span class="ruta-nombre">Colonia Solidaridad - León García - Eco Central Grande</span>
+        <button class="fav-btn"><i class="fa-regular fa-star"></i></button>
+      </div>
+      <div class="ruta-card" data-ruta="12">
+        <span class="ruta-nombre">Colonia Tipzen - Eco Central Grande</span>
+        <button class="fav-btn"><i class="fa-regular fa-star"></i></button>
+      </div>
+      <div class="ruta-card" data-ruta="13">
+        <span class="ruta-nombre">Colonia Villa Brisa - Colonia Solidaridad - Eco Central Chica</span>
+        <button class="fav-btn"><i class="fa-regular fa-star"></i></button>
+      </div>
+      <div class="ruta-card" data-ruta="14">
+        <span class="ruta-nombre">Cuartel Militar - Eco Central Chica</span>
+        <button class="fav-btn"><i class="fa-regular fa-star"></i></button>
+      </div>
+      <div class="ruta-card" data-ruta="15">
+        <span class="ruta-nombre">Ejido Montecillos - Citlalmina - Eco Central Grande</span>
+        <button class="fav-btn"><i class="fa-regular fa-star"></i></button>
+      </div>
+      <div class="ruta-card" data-ruta="16">
+        <span class="ruta-nombre">El Abra - Cuartel Militar - Eco Central Chica</span>
+        <button class="fav-btn"><i class="fa-regular fa-star"></i></button>
+      </div>
+      <div class="ruta-card" data-ruta="17">
+        <span class="ruta-nombre">Fracc. El Consuelo - Pedro Antonio de Los Santos - Eco Central Grande</span>
+        <button class="fav-btn"><i class="fa-regular fa-star"></i></button>
+      </div>
+      <div class="ruta-card" data-ruta="18">
+        <span class="ruta-nombre">Fracc. El Consuelo - Valle Alto - Eco Central Chica</span>
+        <button class="fav-btn"><i class="fa-regular fa-star"></i></button>
+      </div>
+      <div class="ruta-card" data-ruta="19">
+        <span class="ruta-nombre">Fracc. Miravalles - Directo Hospital General</span>
+        <button class="fav-btn"><i class="fa-regular fa-star"></i></button>
+      </div>
+      <div class="ruta-card" data-ruta="20">
+        <span class="ruta-nombre">Fracc. Miravalles - Valle Alto - Eco Central Chica</span>
+        <button class="fav-btn"><i class="fa-regular fa-star"></i></button>
+      </div>
+      <div class="ruta-card" data-ruta="21">
+        <span class="ruta-nombre">Fracc. Miravalles - Pedro Antonio de Los Santos - Eco Central Chica</span>
+        <button class="fav-btn"><i class="fa-regular fa-star"></i></button>
+      </div>
+      <div class="ruta-card" data-ruta="22">
+        <span class="ruta-nombre">Fracc. Real Campestre - Rafael Curiel - Eco Central Chica</span>
+        <button class="fav-btn"><i class="fa-regular fa-star"></i></button>
+      </div>
+      <div class="ruta-card" data-ruta="23">
+        <span class="ruta-nombre">Fracc. San Rafael - Eco Central Grande</span>
+        <button class="fav-btn"><i class="fa-regular fa-star"></i></button>
+      </div>
+      <div class="ruta-card" data-ruta="24">
+        <span class="ruta-nombre">Infonavit II - Pedro Antonio de Los Santos - Eco Central Chica</span>
+        <button class="fav-btn"><i class="fa-regular fa-star"></i></button>
+      </div>
+      <div class="ruta-card" data-ruta="25">
+        <span class="ruta-nombre">Infonavit II - Directo Hospital General</span>
+        <button class="fav-btn"><i class="fa-regular fa-star"></i></button>
+      </div>
+      <div class="ruta-card" data-ruta="26">
+        <span class="ruta-nombre">La Pimienta - Fracc. Porvenir - Eco Central Chica</span>
+        <button class="fav-btn"><i class="fa-regular fa-star"></i></button>
+      </div>
+      <div class="ruta-card" data-ruta="27">
+        <span class="ruta-nombre">Laguna del Mante - Eco Central Grande</span>
+        <button class="fav-btn"><i class="fa-regular fa-star"></i></button>
+      </div>
+      <div class="ruta-card" data-ruta="28">
+        <span class="ruta-nombre">Tampaya - Central Camionera - Eco Central Grande</span>
+        <button class="fav-btn"><i class="fa-regular fa-star"></i></button>
+      </div>
+      <div class="ruta-card" data-ruta="29">
+        <span class="ruta-nombre">Tamuín - Antiguo Tamuín</span>
+        <button class="fav-btn"><i class="fa-regular fa-star"></i></button>
+      </div>
+      <div class="ruta-card" data-ruta="30">
+        <span class="ruta-nombre">TEC - Estación FF.CC - Pedro Antonio de Los Santos - Eco Central Chica</span>
+        <button class="fav-btn"><i class="fa-regular fa-star"></i></button
+      </div>
+    </div>
+  </section>
+</div>
+
+  <!-- Pantalla Horarios -->
+  <div id="pantalla-horarios" style="display:none;">
+    <section class="horarios">
+      <h3>Horarios simulados</h3>
+      <table id="tabla-horarios">
+        <tr><th>Ruta</th><th>Salida</th><th>Llegada</th></tr>
+      </table>
+    </section>
+  </div>
+
+  <!-- Pantalla Favoritos -->
+  <div id="pantalla-favoritos" style="display:none;">
+    <section class="favoritos">
+      <h3>Mis rutas favoritas</h3>
+      <p>Aquí aparecerán las rutas que marques como favoritas.</p>
+    </section>
+  </div>
+
+  <!-- Navegación inferior -->
+  <nav>
+    <a href="#" data-pantalla="pantalla-mapa">Mapa</a>
+    <a href="#" data-pantalla="pantalla-horarios">Horarios</a>
+    <a href="#" data-pantalla="pantalla-favoritos">Favoritos</a>
+  </nav>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+  <script async defer src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDN73D7a77P_SOeZBTmtYtr8puEOK4kjnY&callback=initMap"></script>
+</body>
+</html>
+  
